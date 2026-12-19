@@ -9,6 +9,11 @@
 - **Projeto:** Minimum Viable Product (MVP)
 - **Ano:** 2026
 
+## Acesso ao notebook
+
+- [Visualizar o notebook no GitHub](./MVP_Analise_Exploratoria_Pix_MED_Publico.ipynb)
+- [Abrir e executar no Google Colab](https://colab.research.google.com/github/andreiapedro35-rgb/mvp-analise-exploratoria-pix-med/blob/main/MVP_Analise_Exploratoria_Pix_MED_Publico.ipynb)
+
 ## 2. Contexto e objetivo
 
 Com a utilização do Pix como meio de pagamento no Brasil, considero importante compreender as suspeitas de fraudes relacionadas a essas transações e os mecanismos utilizados para a recuperação dos valores.

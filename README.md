@@ -45,6 +45,7 @@ Para direcionar minha análise, defini as seguintes perguntas:
 | Quantidade de variáveis originais | 24 |
 | Formato de origem | JSON |
 | Formato de armazenamento | CSV |
+| Licença da base de dados | [Open Data Commons Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/1-0/) |
 
 **Fonte original:**
 
